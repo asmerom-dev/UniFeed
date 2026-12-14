@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agri Cafe menu at Mekelle University with prices in ETB and direct ordering." />
+  <title>Agri Cafe Menu | UniFeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cafeterias.html">Cafeterias</a></li>
+          <li><a class="active" href="menu.html">Menus</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+          <li><a href="order.html">Checkout</a></li>
+        </ul>
+        <a class="nav-cta" href="cart.html">View Cart <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container menu-hero">
+      <div>
+        <span class="eyebrow"><span class="status-dot"></span> INSIDE MEKELLE UNIVERSITY · CAMPUS CAFETERIA</span>
+        <h1>Agri Cafe</h1>
+        <p>Ethiopian meat dishes including ጥብስ, ክትፎ, ድረቅ ጥብስ, ቁርጥ, and ስጋ በእንጀራ.</p>
+        <div class="hero-tags">
+          <span>● Inside Mekelle University</span>
+          <span>Prices in ETB</span>
+          <span>Direct Cafe Contact</span>
+        </div>
+      </div>
+      <img src="images/agri-cafe.jpg" alt="Agri Cafe food spread" />
+    </section>
+
+    <section class="container menu-area" id="menu-items">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">FRESH CAMPUS MENU</span>
+          <h2>Explore the Menu</h2>
+          <p>Filter by food category or browse every item and add it to your cart.</p>
+        </div>
+        <a class="text-link" href="cart.html">Go to Cart →</a>
+      </div>
+
+      <div class="filter-row" id="filters" role="group" aria-label="Filter menu by category">
+          <button class="filter-chip active" type="button" data-filter="All">All</button>
+          <button class="filter-chip" type="button" data-filter="Meat Dishes">Meat Dishes</button>
+          <button class="filter-chip" type="button" data-filter="Drinks">Drinks</button>
+          <button class="filter-chip" type="button" data-filter="Fresh Juice">Fresh Juice</button>
+      </div>
+
+      <div class="food-grid" id="food-grid" data-cafe="agri" data-cafe-name="Agri Cafe">
+          <article class="food-card" data-category="Meat Dishes" data-name="ጥብስ (Tibs)" data-price="450" data-image="images/tibs.jpg">
+            <div class="food-visual">
+              <img src="images/tibs.jpg" alt="ጥብስ (Tibs)" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ጥብስ (Tibs)</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">450 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ክትፎ (Kitfo)" data-price="550" data-image="images/kitfo.jpg">
+            <div class="food-visual">
+              <img src="images/kitfo.jpg" alt="ክትፎ (Kitfo)" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ክትፎ (Kitfo)</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">550 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ድረቅ ጥብስ" data-price="500" data-image="images/derek-tibs.jpg">
+            <div class="food-visual">
+              <img src="images/derek-tibs.jpg" alt="ድረቅ ጥብስ" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ድረቅ ጥብስ</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">500 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ቁርጥ" data-price="600" data-image="images/kurt.jpg">
+            <div class="food-visual">
+              <img src="images/kurt.jpg" alt="ቁርጥ" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ቁርጥ</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">600 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ስጋ በእንጀራ" data-price="380" data-image="images/siga-injera.jpg">
+            <div class="food-visual">
+              <img src="images/siga-injera.jpg" alt="ስጋ በእንጀራ" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ስጋ በእንጀራ</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">380 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Coffee" data-price="45" data-image="images/coffee.jpg">
+            <div class="food-visual">
+              <img src="images/coffee.jpg" alt="Coffee" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Coffee</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">45 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Tea" data-price="30" data-image="images/tea.jpg">
+            <div class="food-visual">
+              <img src="images/tea.jpg" alt="Tea" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Tea</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">30 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Fresh Juice" data-name="Mango Juice" data-price="70" data-image="images/mango-juice.jpg">
+            <div class="food-visual">
+              <img src="images/mango-juice.jpg" alt="Mango Juice" loading="lazy" />
+              <span class="food-category">Fresh Juice</span>
+            </div>
+            <div class="food-info">
+              <h3>Mango Juice</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">70 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Fresh Juice" data-name="Avocado Juice" data-price="85" data-image="images/avocado-juice.jpg">
+            <div class="food-visual">
+              <img src="images/avocado-juice.jpg" alt="Avocado Juice" loading="lazy" />
+              <span class="food-category">Fresh Juice</span>
+            </div>
+            <div class="food-info">
+              <h3>Avocado Juice</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">85 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Milk" data-price="55" data-image="images/milk.jpg">
+            <div class="food-visual">
+              <img src="images/milk.jpg" alt="Milk" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Milk</h3>
+              <p>Agri Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">55 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="container contact-panel">
+      <div>
+        <span class="eyebrow">DIRECT CAFETERIA CONTACT</span>
+        <h2>Contact Agri Cafe</h2>
+        <p>Reach out directly to confirm availability, payment, and campus delivery.</p>
+      </div>
+      <div class="contact-list">
+        <p><strong>Telephone</strong><span>09** **47</span></p>
+        <p><strong>Telegram</strong><a href="https://t.me/learn_discipline22" target="_blank" rel="noopener">@learn_discipline22</a></p>
+        <p><strong>WhatsApp</strong><span>@agri_food21</span></p>
+      </div>
+      <a class="button button-dark" href="order.html">Checkout &amp; Payment ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+          <p>Connecting students and staff with five cafeterias inside Mekelle University.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="cafeterias.html">Cafeterias</a>
+          <a href="menu.html">Food Menus</a>
+        </div>
+        <div class="footer-column">
+          <h4>Cafeterias</h4>
+          <a href="corner-menu.html">Corner Cafe</a>
+          <a href="africa-menu.html">Africa Cafe</a>
+          <a href="agri-menu.html">Agri Cafe</a>
+          <a href="eitm-menu.html">E-ITM Cafe</a>
+          <a href="aron-menu.html">Aron Cafe</a>
+        </div>
+        <div class="footer-column">
+          <h4>Ordering</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="order.html">Checkout &amp; Payment</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UniFeed · Mekelle University Campus Food Ordering</p>
+        <p>Agri Cafe · Inside Mekelle University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

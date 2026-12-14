@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aron Cafe menu at Mekelle University with prices in ETB and direct ordering." />
+  <title>Aron Cafe Menu | UniFeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cafeterias.html">Cafeterias</a></li>
+          <li><a class="active" href="menu.html">Menus</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+          <li><a href="order.html">Checkout</a></li>
+        </ul>
+        <a class="nav-cta" href="cart.html">View Cart <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container menu-hero">
+      <div>
+        <span class="eyebrow"><span class="status-dot"></span> INSIDE MEKELLE UNIVERSITY · CAMPUS CAFETERIA</span>
+        <h1>Aron Cafe</h1>
+        <p>Traditional meals, modern fast foods, Ethiopian meat dishes, ice cream, and drinks.</p>
+        <div class="hero-tags">
+          <span>● Inside Mekelle University</span>
+          <span>Prices in ETB</span>
+          <span>Direct Cafe Contact</span>
+        </div>
+      </div>
+      <img src="images/aron-cafe.jpg" alt="Aron Cafe food spread" />
+    </section>
+
+    <section class="container menu-area" id="menu-items">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">FRESH CAMPUS MENU</span>
+          <h2>Explore the Menu</h2>
+          <p>Filter by food category or browse every item and add it to your cart.</p>
+        </div>
+        <a class="text-link" href="cart.html">Go to Cart →</a>
+      </div>
+
+      <div class="filter-row" id="filters" role="group" aria-label="Filter menu by category">
+          <button class="filter-chip active" type="button" data-filter="All">All</button>
+          <button class="filter-chip" type="button" data-filter="Pasta &amp; Rice">Pasta &amp; Rice</button>
+          <button class="filter-chip" type="button" data-filter="Traditional">Traditional</button>
+          <button class="filter-chip" type="button" data-filter="Pizza">Pizza</button>
+          <button class="filter-chip" type="button" data-filter="Burgers">Burgers</button>
+          <button class="filter-chip" type="button" data-filter="Sandwiches">Sandwiches</button>
+          <button class="filter-chip" type="button" data-filter="Meat Dishes">Meat Dishes</button>
+          <button class="filter-chip" type="button" data-filter="Ice Cream">Ice Cream</button>
+          <button class="filter-chip" type="button" data-filter="Fresh Juice">Fresh Juice</button>
+          <button class="filter-chip" type="button" data-filter="Drinks">Drinks</button>
+      </div>
+
+      <div class="food-grid" id="food-grid" data-cafe="aron" data-cafe-name="Aron Cafe">
+          <article class="food-card" data-category="Pasta &amp; Rice" data-name="መኮረኒ" data-price="140" data-image="images/mekoreni.jpg">
+            <div class="food-visual">
+              <img src="images/mekoreni.jpg" alt="መኮረኒ" loading="lazy" />
+              <span class="food-category">Pasta &amp; Rice</span>
+            </div>
+            <div class="food-info">
+              <h3>መኮረኒ</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">140 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Traditional" data-name="ዳቦ ፍርፍር" data-price="125" data-image="images/dabo-firfir.jpg">
+            <div class="food-visual">
+              <img src="images/dabo-firfir.jpg" alt="ዳቦ ፍርፍር" loading="lazy" />
+              <span class="food-category">Traditional</span>
+            </div>
+            <div class="food-info">
+              <h3>ዳቦ ፍርፍር</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">125 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Traditional" data-name="አትክልት በ እንጀራ" data-price="135" data-image="images/atkilt-injera.jpg">
+            <div class="food-visual">
+              <img src="images/atkilt-injera.jpg" alt="አትክልት በ እንጀራ" loading="lazy" />
+              <span class="food-category">Traditional</span>
+            </div>
+            <div class="food-info">
+              <h3>አትክልት በ እንጀራ</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">135 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Pizza" data-name="Beef Pizza" data-price="490" data-image="images/beef-pizza.jpg">
+            <div class="food-visual">
+              <img src="images/beef-pizza.jpg" alt="Beef Pizza" loading="lazy" />
+              <span class="food-category">Pizza</span>
+            </div>
+            <div class="food-info">
+              <h3>Beef Pizza</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">490 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Burgers" data-name="Cheese Burger" data-price="280" data-image="images/cheese-burger.jpg">
+            <div class="food-visual">
+              <img src="images/cheese-burger.jpg" alt="Cheese Burger" loading="lazy" />
+              <span class="food-category">Burgers</span>
+            </div>
+            <div class="food-info">
+              <h3>Cheese Burger</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">280 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Sandwiches" data-name="Club Sandwich" data-price="250" data-image="images/club-sandwich.jpg">
+            <div class="food-visual">
+              <img src="images/club-sandwich.jpg" alt="Club Sandwich" loading="lazy" />
+              <span class="food-category">Sandwiches</span>
+            </div>
+            <div class="food-info">
+              <h3>Club Sandwich</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">250 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Traditional" data-name="እርጥብ" data-price="190" data-image="images/ertib.jpg">
+            <div class="food-visual">
+              <img src="images/ertib.jpg" alt="እርጥብ" loading="lazy" />
+              <span class="food-category">Traditional</span>
+            </div>
+            <div class="food-info">
+              <h3>እርጥብ</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">190 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ጥብስ (Tibs)" data-price="480" data-image="images/tibs.jpg">
+            <div class="food-visual">
+              <img src="images/tibs.jpg" alt="ጥብስ (Tibs)" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ጥብስ (Tibs)</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">480 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Meat Dishes" data-name="ድረቅ ጥብስ" data-price="520" data-image="images/derek-tibs.jpg">
+            <div class="food-visual">
+              <img src="images/derek-tibs.jpg" alt="ድረቅ ጥብስ" loading="lazy" />
+              <span class="food-category">Meat Dishes</span>
+            </div>
+            <div class="food-info">
+              <h3>ድረቅ ጥብስ</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">520 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Ice Cream" data-name="Vanilla Ice Cream" data-price="100" data-image="images/vanilla-ice-cream.jpg">
+            <div class="food-visual">
+              <img src="images/vanilla-ice-cream.jpg" alt="Vanilla Ice Cream" loading="lazy" />
+              <span class="food-category">Ice Cream</span>
+            </div>
+            <div class="food-info">
+              <h3>Vanilla Ice Cream</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">100 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Fresh Juice" data-name="Mango Juice" data-price="75" data-image="images/mango-juice.jpg">
+            <div class="food-visual">
+              <img src="images/mango-juice.jpg" alt="Mango Juice" loading="lazy" />
+              <span class="food-category">Fresh Juice</span>
+            </div>
+            <div class="food-info">
+              <h3>Mango Juice</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">75 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Fresh Juice" data-name="Avocado Juice" data-price="90" data-image="images/avocado-juice.jpg">
+            <div class="food-visual">
+              <img src="images/avocado-juice.jpg" alt="Avocado Juice" loading="lazy" />
+              <span class="food-category">Fresh Juice</span>
+            </div>
+            <div class="food-info">
+              <h3>Avocado Juice</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">90 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Tea" data-price="30" data-image="images/tea.jpg">
+            <div class="food-visual">
+              <img src="images/tea.jpg" alt="Tea" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Tea</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">30 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Milk" data-price="55" data-image="images/milk.jpg">
+            <div class="food-visual">
+              <img src="images/milk.jpg" alt="Milk" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Milk</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">55 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+          <article class="food-card" data-category="Drinks" data-name="Macchiato" data-price="75" data-image="images/macchiato.jpg">
+            <div class="food-visual">
+              <img src="images/macchiato.jpg" alt="Macchiato" loading="lazy" />
+              <span class="food-category">Drinks</span>
+            </div>
+            <div class="food-info">
+              <h3>Macchiato</h3>
+              <p>Aron Cafe · Inside Mekelle University</p>
+              <div class="food-bottom">
+                <strong class="food-price">75 ETB</strong>
+                <span class="availability">● Available</span>
+              </div>
+              <button class="add-button" type="button">Add to Cart +</button>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="container contact-panel">
+      <div>
+        <span class="eyebrow">DIRECT CAFETERIA CONTACT</span>
+        <h2>Contact Aron Cafe</h2>
+        <p>Reach out directly to confirm availability, payment, and campus delivery.</p>
+      </div>
+      <div class="contact-list">
+        <p><strong>Telephone</strong><span>09** **49</span></p>
+        <p><strong>Telegram</strong><a href="https://t.me/Brookxenos" target="_blank" rel="noopener">@Brookxenos</a></p>
+        <p><strong>WhatsApp</strong><span>@aron_cafe23</span></p>
+      </div>
+      <a class="button button-dark" href="order.html">Checkout &amp; Payment ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+          <p>Connecting students and staff with five cafeterias inside Mekelle University.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="cafeterias.html">Cafeterias</a>
+          <a href="menu.html">Food Menus</a>
+        </div>
+        <div class="footer-column">
+          <h4>Cafeterias</h4>
+          <a href="corner-menu.html">Corner Cafe</a>
+          <a href="africa-menu.html">Africa Cafe</a>
+          <a href="agri-menu.html">Agri Cafe</a>
+          <a href="eitm-menu.html">E-ITM Cafe</a>
+          <a href="aron-menu.html">Aron Cafe</a>
+        </div>
+        <div class="footer-column">
+          <h4>Ordering</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="order.html">Checkout &amp; Payment</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UniFeed · Mekelle University Campus Food Ordering</p>
+        <p>Aron Cafe · Inside Mekelle University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

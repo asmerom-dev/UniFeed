@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Review your ordered items, enter your delivery info, copy your order message, view cafeteria payment methods, and contact the cafeteria." />
+  <title>Checkout &amp; Payment | UniFeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cafeterias.html">Cafeterias</a></li>
+          <li><a href="menu.html">Menus</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+          <li><a class="active" href="order.html">Checkout</a></li>
+        </ul>
+        <a class="nav-cta" href="cafeterias.html">Browse Cafeterias <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="simple-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="status-dot"></span> STEP 4, 5 &amp; 6 · CHECKOUT &amp; CONTACT</span>
+        <h1>Checkout &amp; <em>order details.</em></h1>
+        <p>Review your ordered items and total price, enter your delivery information, copy your order message, and pay or contact the selected cafeteria.</p>
+      </div>
+    </section>
+
+    <!-- 1. ORDERED ITEMS & TOTAL + 2. CUSTOMER INFO & COPY -->
+    <section class="container order-layout">
+      <section class="order-panel">
+        <span class="eyebrow">1 · ORDERED ITEMS &amp; TOTAL PRICE</span>
+        <h2>Your Order Summary</h2>
+        <p id="checkout-cafe" class="fine-print">Loading selected cafeteria…</p>
+        <div id="checkout-items"></div>
+        <div class="summary-total">
+          <span>Total Amount</span>
+          <strong id="checkout-total">0 ETB</strong>
+        </div>
+        <a class="text-link return-cart-link" href="cart.html">← Edit items in cart</a>
+      </section>
+
+      <section class="order-panel" id="customer-info-panel">
+        <span class="eyebrow">2 · YOUR INFORMATION &amp; COPY MESSAGE</span>
+        <h2>Delivery Details &amp; Copy</h2>
+        <p class="fine-print" style="margin-top:0">Enter your details below, then copy your complete order message to paste into Telegram or WhatsApp.</p>
+        <div class="customer-details-box" style="border-top:0;margin-top:8px;padding-top:4px">
+          <label for="customer-name">Full Name</label>
+          <input id="customer-name" type="text" placeholder="e.g., Asmerom Teklay" />
+          <label for="customer-location">Campus Location (Dormitory / Staff Building / Authorized Spot)</label>
+          <input id="customer-location" type="text" placeholder="e.g., Dormitory Block 12, Room 204" />
+          <label for="customer-phone">Phone Number</label>
+          <input id="customer-phone" type="tel" placeholder="e.g., 09XX XXX XXX" />
+        </div>
+        <div id="checkout-copy-area" style="margin-top:16px"></div>
+      </section>
+    </section>
+
+    <!-- 3. RESPECTIVE CAFE PAYMENT METHODS + CONTACT DETAILS -->
+    <section class="container payments-section">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">3 · PAYMENT METHODS &amp; CAFETERIA CONTACT</span>
+          <h2>Order through Call or DM via Telegram or WhatsApp</h2>
+          <p>Use the selected cafeteria’s CBE or Telebirr account to pay, and reach them via phone, Telegram, or WhatsApp.</p>
+        </div>
+      </div>
+      <div id="checkout-cafe-details" class="payment-grid"></div>
+    </section>
+
+    <!-- CAMPUS DELIVERY POLICY + 4. RESET / REFRESH CART -->
+    <section class="container delivery-policy-strip">
+      <div class="policy-card">
+        <span class="eyebrow">CAMPUS DELIVERY POLICY</span>
+        <h3>Authorized Delivery Locations Inside Mekelle University</h3>
+        <p>Customers can order delivery to student dormitories and all staff buildings, as well as other authorized campus locations.</p>
+      </div>
+
+      <div class="reset-checkout-box" id="reset-checkout-box">
+        <div>
+          <span class="eyebrow">FINISHED ORDERING?</span>
+          <h3>Reset Cart for Your Next Order</h3>
+          <p>Once you have sent your order and payment to the cafeteria, clear your cart so it starts fresh next time you order.</p>
+        </div>
+        <button type="button" class="button button-dark" id="reset-order-btn">Reset &amp; Clear Cart ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+          <p>Connecting students and staff with five cafeterias inside Mekelle University.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="cafeterias.html">Cafeterias</a>
+          <a href="menu.html">Food Menus</a>
+        </div>
+        <div class="footer-column">
+          <h4>Cafeterias</h4>
+          <a href="corner-menu.html">Corner Cafe</a>
+          <a href="africa-menu.html">Africa Cafe</a>
+          <a href="agri-menu.html">Agri Cafe</a>
+          <a href="eitm-menu.html">E-ITM Cafe</a>
+          <a href="aron-menu.html">Aron Cafe</a>
+        </div>
+        <div class="footer-column">
+          <h4>Ordering</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="order.html">Checkout &amp; Payment</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UniFeed · Mekelle University Campus Food Ordering</p>
+        <p>Each cafeteria keeps separate payment and contact details.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

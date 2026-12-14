@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse food menus from all five cafeterias inside Mekelle University." />
+  <title>Food Menus | UniFeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cafeterias.html">Cafeterias</a></li>
+          <li><a class="active" href="menu.html">Menus</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a></li>
+          <li><a href="order.html">Checkout</a></li>
+        </ul>
+        <a class="nav-cta" href="cart.html">View Cart <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="status-dot"></span> FIVE CAFETERIAS · ONE CAMPUS</span>
+        <h1>Choose a cafeteria <span>menu.</span></h1>
+        <p>Select a cafeteria inside Mekelle University to view all food items, prices in ETB, and current availability.</p>
+      </div>
+    </section>
+
+    <section class="directory-section">
+      <div class="container">
+        <div class="directory-grid">
+          <a class="directory-card" href="corner-menu.html">
+            <img src="images/corner-cafe.jpg" alt="Corner Cafe traditional Ethiopian dishes" />
+            <div class="directory-body">
+              <span class="eyebrow">TRADITIONAL ETHIOPIAN FAVORITES</span>
+              <h3>Corner Cafe</h3>
+              <p>Injera firfir, መኮረኒ, ዳቦ ፍርፍር, ሶሲ በ እንጀራ, ድንች በ እንጀራ, አትክልት በ እንጀራ, rice, tea, coffee, and fresh juices.</p>
+              <b>Open Corner Cafe Menu ↗</b>
+            </div>
+          </a>
+
+          <a class="directory-card" href="africa-menu.html">
+            <img src="images/africa-cafe.jpg" alt="Africa Cafe pizza, burgers, and sandwiches" />
+            <div class="directory-body">
+              <span class="eyebrow">PIZZA, BURGERS &amp; MODERN BITES</span>
+              <h3>Africa Cafe</h3>
+              <p>Cheese, chicken, and beef pizza, burgers, chicken &amp; club sandwiches, እርጥብ, ice cream, and juices.</p>
+              <b>Open Africa Cafe Menu ↗</b>
+            </div>
+          </a>
+
+          <a class="directory-card" href="agri-menu.html">
+            <img src="images/agri-cafe.jpg" alt="Agri Cafe Ethiopian meat dishes" />
+            <div class="directory-body">
+              <span class="eyebrow">ETHIOPIAN MEAT DISHES</span>
+              <h3>Agri Cafe</h3>
+              <p>ጥብስ (Tibs), ክትፎ (Kitfo), ድረቅ ጥብስ, ቁርጥ, ስጋ በእንጀራ, coffee, tea, milk, and fresh fruit juices.</p>
+              <b>Open Agri Cafe Menu ↗</b>
+            </div>
+          </a>
+
+          <a class="directory-card" href="eitm-menu.html">
+            <img src="images/eitm-cafe.jpg" alt="E-ITM Cafe mixed food tray" />
+            <div class="directory-body">
+              <span class="eyebrow">CAMPUS FAVORITES MIX</span>
+              <h3>E-ITM Cafe</h3>
+              <p>Pasta with injera, injera firfir, rice, pizza, classic burger, chicken sandwich, tibs, juices, and coffee.</p>
+              <b>Open E-ITM Cafe Menu ↗</b>
+            </div>
+          </a>
+
+          <a class="directory-card" href="aron-menu.html">
+            <img src="images/aron-cafe.jpg" alt="Aron Cafe traditional and modern dishes" />
+            <div class="directory-body">
+              <span class="eyebrow">TRADITIONAL, MODERN &amp; MEAT</span>
+              <h3>Aron Cafe</h3>
+              <p>መኮረኒ, ዳቦ ፍርፍር, beef pizza, cheese burger, club sandwich, ጥብስ, ድረቅ ጥብስ, ice cream, and drinks.</p>
+              <b>Open Aron Cafe Menu ↗</b>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="index.html">Uni<span>Feed</span><span class="logo-dot">.</span></a>
+          <p>Connecting students and staff with five cafeterias inside Mekelle University.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="cafeterias.html">Cafeterias</a>
+          <a href="menu.html">Food Menus</a>
+        </div>
+        <div class="footer-column">
+          <h4>Cafeterias</h4>
+          <a href="corner-menu.html">Corner Cafe</a>
+          <a href="africa-menu.html">Africa Cafe</a>
+          <a href="agri-menu.html">Agri Cafe</a>
+          <a href="eitm-menu.html">E-ITM Cafe</a>
+          <a href="aron-menu.html">Aron Cafe</a>
+        </div>
+        <div class="footer-column">
+          <h4>Ordering</h4>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="order.html">Checkout &amp; Payment</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UniFeed · Mekelle University Campus Food Ordering</p>
+        <p>Each cafeteria maintains separate payment and contact details.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
